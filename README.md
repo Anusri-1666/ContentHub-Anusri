@@ -38,6 +38,23 @@ notes, reports and other useful outputs.
 Add your working application URL here.
 
 ## Team Members
-#### A.Anusri-250200183-Core platform development, UI, database, and project integration.
-#### J.Manaswini-250200240-AI content transformation and prompt engineering.
-#### J.Mukesh-250200580-Report generation and workflow automation.
+#### A.Anusri-250200183– Core Platform
+- Main Streamlit application and dashboard
+- Signup, login, and user session handling
+- File upload and content input
+- SQLite database and history
+- Quiz, analytics, and application navigation
+- Integration of Manaswini's and Mukesh's modules
+#### J.Manaswini-250200240– AI Transformation Module
+- AI content transformation engine
+- Prompt engineering and task-specific prompts
+- AI provider/API integration
+- Content generation logic
+- Templates and generated content handling
+- Export functionality and integration with the main platform
+#### J.Mukesh-250200580-Reports and Workflow Module
+- Report generation module
+- Structured report creation
+- Workflow engine
+- Workflow templates and task coordination
+- Integration of reports and workflows with ContentHub
