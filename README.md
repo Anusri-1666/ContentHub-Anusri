@@ -38,6 +38,6 @@ notes, reports and other useful outputs.
 Add your working application URL here.
 
 ## Team Members
-A.Anusri-250200183-Core platform development, UI, database, and project integration.
-J.Manaswini-250200240-AI content transformation and prompt engineering.
-J.Mukesh-250200580-Report generation and workflow automation.
+### A.Anusri-250200183-Core platform development, UI, database, and project integration.
+### J.Manaswini-250200240-AI content transformation and prompt engineering.
+### J.Mukesh-250200580-Report generation and workflow automation.
